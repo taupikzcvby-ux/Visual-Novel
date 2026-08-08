@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <title>After the Last Bell — Visual Novel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <section id="title-screen" class="screen active">
+      <div class="title-card">
+        <p class="eyebrow">A MINI VISUAL NOVEL</p>
+        <h1>After the Last Bell</h1>
+        <p class="tagline">Satu sekolah. Satu misteri. Banyak pilihan.</p>
+        <div class="menu-buttons">
+          <button id="new-game-btn" class="primary">New Game</button>
+          <button id="continue-btn">Continue</button>
+          <button id="chapter-btn">Chapter Select</button>
+        </div>
+        <p class="hint">Progress tersimpan otomatis di browser.</p>
+      </div>
+    </section>
+
+    <section id="game-screen" class="screen">
+      <div id="scene" class="scene classroom">
+        <div class="chapter-label" id="chapter-label">CHAPTER 1</div>
+
+        <div id="characters" class="characters">
+          <div class="character left hidden" id="char-left">
+            <div class="sprite" id="sprite-left">?</div>
+            <div class="char-name" id="name-left"></div>
+          </div>
+          <div class="character center hidden" id="char-center">
+            <div class="sprite" id="sprite-center">?</div>
+            <div class="char-name" id="name-center"></div>
+          </div>
+          <div class="character right hidden" id="char-right">
+            <div class="sprite" id="sprite-right">?</div>
+            <div class="char-name" id="name-right"></div>
+          </div>
+        </div>
+
+        <div class="dialogue-wrap">
+          <div class="dialogue-box">
+            <div class="speaker" id="speaker">Narrator</div>
+            <div class="dialogue" id="dialogue"></div>
+            <button id="next-btn" class="next-btn" aria-label="Lanjut">▶</button>
+          </div>
+        </div>
+
+        <div id="choice-box" class="choice-box hidden"></div>
+
+        <div class="hud">
+          <span id="progress-text">Chapter 1</span>
+          <div class="hud-actions">
+            <button id="backlog-btn">Log</button>
+            <button id="save-btn">Save</button>
+            <button id="menu-btn">Menu</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapter-screen" class="screen">
+      <div class="panel">
+        <button class="back-btn" id="chapter-back">← Back</button>
+        <p class="eyebrow">STORY</p>
+        <h2>Chapter Select</h2>
+        <p class="muted">Chapter akan terbuka setelah kamu menyelesaikan chapter sebelumnya.</p>
+        <div id="chapter-list" class="chapter-list"></div>
+      </div>
+    </section>
+
+    <section id="backlog-screen" class="screen">
+      <div class="panel">
+        <button class="back-btn" id="backlog-back">← Back</button>
+        <p class="eyebrow">HISTORY</p>
+        <h2>Dialogue Log</h2>
+        <div id="backlog-list" class="backlog-list"></div>
+      </div>
+    </section>
+
+    <div id="toast" class="toast"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
